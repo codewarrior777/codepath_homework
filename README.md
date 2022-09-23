@@ -9,7 +9,7 @@
 
 **Challenges and Problems**: 
 
-### Installing VirtualBox and Kali Linux
+### Installing VMware Workstation and Kali Linux
 
 ![Booting_Kali_Ramos](https://user-images.githubusercontent.com/88735919/191887909-58a902ee-08a3-4b9a-8165-ba0f44da8caf.gif)
 
